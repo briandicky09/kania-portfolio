@@ -145,7 +145,9 @@ export const skills = {
 export const experience = [
   {
     role: "Economy Creative Staff",
-    company: "HIMATIFA — UPN \"Veteran\" Jawa Timur",
+    organization: "HIMATIFA",
+    institution: "UPN \"Veteran\" Jawa Timur",
+    company: "HIMATIFA",
     period: "Apr 2025 – Apr 2026",
     highlight: "Managed IDR 25M+ income & reached 300+ audience",
     description: "Promoted creative economy products and initiatives to 300+ prospective customers and audiences, supporting sales and organizational outreach. Managed daily financial records, supervised IDR 25,000,000+ in cumulative revenue, coordinated operational sales schedules, and monitored financial activities.",
@@ -157,7 +159,9 @@ export const experience = [
   },
   {
     role: "Vice Chairperson",
-    company: "OK HIJAK 2025 — HIMATIFA",
+    organization: "OK HIJAK 2025",
+    institution: "HIMATIFA",
+    company: "OK HIJAK 2025",
     period: "May 2025 – Dec 2025",
     highlight: "Coordinated 10+ external procurement vendors",
     description: "Supported the Chairperson in directing comprehensive event operations and execution. Coordinated with 10+ external vendors for procurement, production, and technical requirements. Facilitated cross-division discussions, resolved operational bottlenecks, and managed merchandise planning, sales, and distribution.",
@@ -168,7 +172,9 @@ export const experience = [
   },
   {
     role: "Event Manager & Master of Ceremony",
-    company: "MOSAIK 2026 — BEM Fakultas Ilmu Komputer",
+    organization: "MOSAIK 2026",
+    institution: "BEM Fakultas Ilmu Komputer",
+    company: "MOSAIK 2026",
     period: "Aug 2026",
     highlight: "Directed 50+ committee members for 800+ new students",
     description: "Coordinated 50+ committee members to ensure seamless event execution and inter-division alignment. Formulated and managed the master event rundown for the faculty orientation program attended by 800+ new students, supervising live stage flow and strict adherence to schedule.",

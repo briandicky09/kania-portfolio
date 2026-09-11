@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 
 export default function Preloader({ onComplete }) {
@@ -80,11 +80,14 @@ export default function Preloader({ onComplete }) {
       aria-hidden="true"
       className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#eeebe6]"
     >
-      <div ref={logoRef} style={{ opacity: 0 }} className="flex items-baseline gap-0 select-none">
-        <span className="font-general text-3xl sm:text-4xl font-bold tracking-tight lowercase text-primary-200">
-          kanianata
+      <div ref={logoRef} style={{ opacity: 0 }} className="flex items-baseline gap-1 select-none">
+        <span
+          className="font-latin text-4xl sm:text-5xl text-primary-200 font-bold tracking-wide capitalize"
+          style={{ fontFamily: "'Dancing Script', 'Alex Brush', 'Caveat', cursive" }}
+        >
+          Kanianata
         </span>
-        <span className="text-secondary-500 text-2xl sm:text-3xl font-bold">.</span>
+        <span className="text-secondary-500 text-3xl sm:text-4xl font-bold">.</span>
       </div>
 
       <div

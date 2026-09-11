@@ -12,23 +12,65 @@ export default function About() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      ScrollTrigger.create({
-        trigger: aboutSection.current,
-        start: "top 65%",
-        animation: gsap
-          .timeline()
-          .to(
-            heading.current,
-            { opacity: 1, y: 0, ease: "power4.out", duration: 1.1 },
-            0
-          )
-          .to(
-            body.current,
-            { opacity: 1, y: 0, ease: "power4.out", duration: 1.1 },
-            0.15
-          ),
-        toggleActions: "play none none none",
-      });
+      // Profile Image entrance
+      if (profile.current) {
+        gsap.fromTo(
+          profile.current,
+          { opacity: 0, y: 30, scale: 0.96 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 1.0,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: profile.current,
+              start: "top 85%",
+              toggleActions: "play none none none",
+            },
+          }
+        );
+      }
+
+      // Heading entrance - triggers directly on heading so mobile users see it animate
+      if (heading.current) {
+        gsap.fromTo(
+          heading.current,
+          { opacity: 0, y: 35 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 1.1,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: heading.current,
+              start: "top 85%",
+              toggleActions: "play none none none",
+            },
+          }
+        );
+      }
+
+      // Body paragraphs entrance - triggers when body enters view
+      if (body.current) {
+        gsap.fromTo(
+          body.current,
+          { opacity: 0, y: 35 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 1.1,
+            delay: 0.1,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: body.current,
+              start: "top 85%",
+              toggleActions: "play none none none",
+            },
+          }
+        );
+      }
+
       ScrollTrigger.refresh();
     });
 

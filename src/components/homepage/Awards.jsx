@@ -73,16 +73,13 @@ export default function Awards() {
           style={{ opacity: 0 }}
           className="glow-card rounded-2xl border border-secondary-400/20 bg-accent-300 p-8 md:p-12 shadow-sm transition-all duration-300 hover:border-secondary-500/50 hover:shadow-md"
         >
-          {/* Timeline & Location Tags */}
+          {/* Timeline & Location Tags - Period and Location only */}
           <div ref={badgesRef} style={{ opacity: 0 }} className="flex flex-wrap items-center gap-3">
             <span className="rounded-full border border-secondary-400/30 bg-secondary-100 px-4 py-1 text-body-4 text-secondary-500 font-medium">
               {education.period}
             </span>
             <span className="rounded-full border border-secondary-400/30 bg-secondary-100 px-4 py-1 text-body-4 text-secondary-400 font-medium">
               {education.location}
-            </span>
-            <span className="rounded-full bg-secondary-100 border border-secondary-500/30 px-4 py-1 text-body-4 font-bold text-secondary-500">
-              GPA: {education.gpa}
             </span>
           </div>
 

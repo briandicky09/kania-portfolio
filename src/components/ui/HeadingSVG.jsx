@@ -1,8 +1,8 @@
 export default function HeadingSVG() {
   return (
-    <div>
+    <div className="flex items-center">
       <svg
-        className="hidden sm:block sm:scale-125 xl:scale-[200%]"
+        className="block w-3.5 h-2 sm:w-5 sm:h-2.5 sm:scale-125 xl:scale-[200%] text-secondary-400"
         width="20"
         height="20"
         viewBox="0 0 32 16"

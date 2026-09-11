@@ -35,12 +35,12 @@ const HomePage = () => {
         headings.forEach((individualHeading) => {
           ScrollTrigger.create({
             trigger: heading,
-            start: "top 75%",
+            start: "top 85%",
             animation: gsap.to(individualHeading, {
               opacity: 1,
               y: 0,
-              ease: "power4.out",
-              duration: 1,
+              ease: "power3.out",
+              duration: 1.1,
             }),
             toggleActions: "play none none none",
           });

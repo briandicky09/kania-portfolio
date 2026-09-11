@@ -43,6 +43,10 @@
     font-style: normal;
   }
 
+  .font-latin {
+    font-family: 'Dancing Script', 'Alex Brush', 'Caveat', cursive;
+  }
+
   @media (min-width: 640px) {
     * {
       cursor: none;

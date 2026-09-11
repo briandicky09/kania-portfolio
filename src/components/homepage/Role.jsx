@@ -12,12 +12,12 @@ export default function Role() {
       if (roleText.current) {
         gsap.fromTo(
           roleText.current,
-          { opacity: 0, y: 40 },
+          { opacity: 0, y: 45 },
           {
             opacity: 1,
             y: 0,
-            duration: 1.1,
-            ease: "power4.out",
+            duration: 1.25,
+            ease: "power3.out",
             scrollTrigger: {
               trigger: roleText.current,
               start: "top 85%",

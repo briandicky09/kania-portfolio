@@ -20,49 +20,52 @@ export default function Works() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: articleRef.current,
-          start: "top 82%",
-          toggleActions: "play none none none",
-        },
-      });
-
-      tl.fromTo(
-        imgRef.current,
-        { opacity: 0, y: 30 },
-        { opacity: 1, y: 0, duration: 0.9, ease: "power4.out" }
-      )
-        .fromTo(
-          badgesRef.current,
-          { opacity: 0, y: 20 },
-          { opacity: 1, y: 0, duration: 0.75, ease: "power4.out" },
-          "-=0.5"
-        )
-        .fromTo(
-          titleRef.current,
-          { opacity: 0, y: 22 },
-          { opacity: 1, y: 0, duration: 0.85, ease: "power4.out" },
-          "-=0.45"
-        )
-        .fromTo(
-          descRef.current,
-          { opacity: 0, y: 20 },
-          { opacity: 1, y: 0, duration: 0.8, ease: "power4.out" },
-          "-=0.45"
-        )
-        .fromTo(
-          tagsRef.current,
-          { opacity: 0, y: 16 },
-          { opacity: 1, y: 0, duration: 0.7, ease: "power4.out" },
-          "-=0.4"
-        )
-        .fromTo(
-          ctaRef.current,
-          { opacity: 0, y: 16 },
-          { opacity: 1, y: 0, duration: 0.7, ease: "power4.out" },
-          "-=0.35"
+      // Image entrance
+      if (imgRef.current) {
+        gsap.fromTo(
+          imgRef.current,
+          { opacity: 0, y: 30 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.95,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: imgRef.current,
+              start: "top 85%",
+              toggleActions: "play none none none",
+            },
+          }
         );
+      }
+
+      // Content elements entrance - triggers when title enters view so mobile users visibly see the animation
+      const contentElements = [
+        badgesRef.current,
+        titleRef.current,
+        descRef.current,
+        tagsRef.current,
+        ctaRef.current,
+      ].filter(Boolean);
+
+      if (titleRef.current) {
+        gsap.fromTo(
+          contentElements,
+          { opacity: 0, y: 24 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.85,
+            stagger: 0.1,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: titleRef.current,
+              start: "top 85%",
+              toggleActions: "play none none none",
+            },
+          }
+        );
+      }
 
       ScrollTrigger.refresh();
     });
