@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::-moz-selection {
+    background: #8C8C73;
+    color: #FFFFFF;
+    text-shadow: none;
+  }
+
+  ::-webkit-selection {
+    background: #8C8C73;
+    color: #FFFFFF;
+    text-shadow: none;
+  }
+
+  ::selection {
+    background: #8C8C73;
+    color: #FFFFFF;
+    text-shadow: none;
+  }
+
+  .text-smooth {
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @font-face {
+    font-family: "CabinetGrotesk-Variable";
+    src: url("./assets/fonts/CabinetGrotesk-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "GeneralSans-Variable";
+    src: url("./assets/fonts/GeneralSans-Variable.ttf") format("truetype");
+    font-weight: 200 700;
+    font-display: swap;
+    font-style: normal;
+  }
+
+  @media (min-width: 640px) {
+    * {
+      cursor: none;
+    }
+  }
+
+  html,
+  body {
+    background-color: #eeebe6;
+    color: #0E0E0C;
+    overflow-x: hidden;
+  }
+
+  a,
+  p,
+  span {
+    @apply font-grotesk;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-general tracking-headings;
+  }
+
+  /* Outlined text effect — neutral ink stroke, matches Portfolio-main's font-outline treatment */
+  .font-outline-white {
+    -webkit-text-stroke: 1.5px #0E0E0C;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  @media (min-width: 640px) {
+    .font-outline-white {
+      -webkit-text-stroke: 2px #0E0E0C;
+      color: rgba(255, 255, 255, 0.82);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .font-outline-white {
+      -webkit-text-stroke: 2.5px #0E0E0C;
+      color: rgba(255, 255, 255, 0.82);
+    }
+  }
+}
+
+@layer components {
+  .button {
+    @apply bg-primary-200 px-8 py-3 text-white font-semibold rounded-full inline-flex items-center justify-center transition-all duration-300 hover:bg-secondary-600 shadow-lg shadow-primary-200/15 hover:shadow-secondary-600/25;
+  }
+}
+
+@layer utilities {
+  nav a:hover~.cursor {
+    transform: scale(5);
+    opacity: 0;
+  }
+
+  .section-heading {
+    clip-path: polygon(0 0, 100% 0%, 100% 100%, 0 100%);
+  }
+
+  /* Neutral ink glow on hover — no color accent, matches Portfolio-main's restrained theme */
+  .glow-card {
+    border-radius: 1rem;
+    transition: box-shadow 0.4s ease, border-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .glow-card:hover {
+    border-color: rgba(14, 14, 12, 0.25);
+    box-shadow:
+      0px 14px 34px -10px rgba(14, 14, 12, 0.14),
+      0px 4px 16px -2px rgba(14, 14, 12, 0.06);
+  }
+}
