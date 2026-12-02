@@ -8,7 +8,6 @@
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![GSAP](https://img.shields.io/badge/Motion-GSAP_%2B_Lenis-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com)
-[![License](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)](LICENSE)
 
 <p>
   <a href="#fitur-utama">Fitur Utama</a> •
@@ -77,7 +76,7 @@ flowchart LR
 
 ```text
 kania-portfolio/
-├── public/                      # favicon.svg, profile.webp & preview proyek
+└── public/                      # favicon.svg, profile.webp & preview proyek
 ├── src/
 │   ├── assets/                  # fonts/, icons/ & images/
 │   ├── components/
@@ -87,7 +86,6 @@ kania-portfolio/
 │   ├── data.js                  # Konfigurasi profil & proyek
 │   ├── App.jsx & main.jsx
 ├── package.json & tailwind.config.js & vite.config.js
-└── LICENSE                      # MIT License
 ```
 
 </details>
